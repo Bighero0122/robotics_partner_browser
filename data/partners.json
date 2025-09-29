@@ -1,0 +1,44 @@
+[
+  {
+    "id": "unitree_g1_lab",
+    "name": "LabX Robotics",
+    "robot": "Unitree G1 EDU",
+    "hourly_usd": 25,
+    "reliability": 4.7,
+    "tags": ["ROS2", "Manipulator", "Humanoid"],
+    "imgs": ["assets/g1_thumb.png"],
+    "specs": {
+      "cpu": "Orin NX",
+      "sensors": "Lidar+Stereo",
+      "notes": "Tethered safety harness"
+    }
+  },
+  {
+    "id": "kscale_kbot",
+    "name": "KScale Studio",
+    "robot": "K-Bot (w/ arm)",
+    "hourly_usd": 18,
+    "reliability": 4.2,
+    "tags": ["ROS2", "Mobile", "Arm"],
+    "imgs": ["assets/kbot_thumb.png"],
+    "specs": {
+      "cpu": "Jetson Nano",
+      "sensors": "Depth",
+      "notes": "Sandboxed arena"
+    }
+  },
+  {
+    "id": "boston_spot",
+    "name": "A-ROBO Tech Labs",
+    "robot": "Boston Dynamics Spot",
+    "hourly_usd": 45,
+    "reliability": 4.9,
+    "tags": ["Mobile", "Outdoor", "Inspection"],
+    "imgs": ["assets/spot_thumb.png"],
+    "specs": {
+      "cpu": "Custom",
+      "sensors": "360° Cameras",
+      "notes": "Weatherproof operations"
+    }
+  }
+]
